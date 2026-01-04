@@ -19,5 +19,10 @@ namespace MemeStockTrader.Shared
 
         // Hisse sembolleri
         public static readonly string[] MEME_STOCKS = { "DOGE", "HODL", "MOON", "LAMBO", "ROCKET", "DIAMOND" };
+
+        // Trends
+        public const string TREND_UP = "↑";
+        public const string TREND_DOWN = "↓";
+        public const string TREND_STABLE = "→";
     }
 }

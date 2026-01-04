@@ -22,7 +22,7 @@ cd c:\cnpproject\MemeStockTrader.Client
 dotnet run
 ```
 
-Komutlar yazın:
+ÖRNEK KOMUTLAR:
 ```
 LOGIN alice
 BUY DOGE 100
@@ -37,7 +37,7 @@ cd c:\cnpproject\MemeStockTrader.Client
 dotnet run
 ```
 
-Başka bir trader adıyla başlayın:
+BAŞKA BİR ÖRNEK:
 ```
 LOGIN bob
 BUY HODL 20

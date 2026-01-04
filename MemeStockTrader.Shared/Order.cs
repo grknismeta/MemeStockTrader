@@ -17,6 +17,9 @@ namespace MemeStockTrader.Shared
 
         public Order()
         {
+            ClientId = string.Empty;
+            Symbol = string.Empty;
+            Message = string.Empty;
             CreatedAt = DateTime.Now;
             Status = OrderStatus.PENDING;
         }
